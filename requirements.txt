@@ -1,0 +1,9 @@
+pip install playwright
+playwright install chromium
+
+# Install Selectolax
+pip install selectolax
+
+# Or install all at once
+pip install playwright selectolax
+playwright install

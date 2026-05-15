@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Ratio Eight Series 2 Coffee Machine",
+    "price": "$799.00",
+    "url": "https://ratiocoffee.com/products/ratio-eight-series-2-coffee-maker",
+    "description": "The Eight Series 2 brings thoughtful upgrades to our original design. A new stainless steel and glass hot water path, dual recipe brew programs, and a durable matte surface offer improved performance without changing the silhouette. With solid wood, handblown glass, and one-button simplicity, it’s still everything you loved—just refined where it matters most. Entirely assembled by hand for those who believe the ritual should feel as good as the coffee tastes."
+  },
+  {
+    "name": "Ratio Eight Original Coffee Machine",
+    "price": "$899.00",
+    "url": "https://ratiocoffee.com/products/ratio-eight",
+    "description": "After ten years, we're wrapping up the final production run of the original Ratio Eight. This version represents everything we set out to build: precision brewing, timeless materials, and a design that elevates the everyday. Each one is hand-assembled by our team here in Portland, Oregon, and we’re down to the final few. It’s the same pour over taste with the touch of just one button, and the last of its kind."
+  },
+  {
+    "name": "Ratio Six Coffee Machine",
+    "price": "$359.00",
+    "url": "https://ratiocoffee.com/products/ratio-six-coffee-machine-series-2",
+    "description": "After ten years, we're wrapping up the final production run of the original Ratio Eight. This version represents everything we set out to build: precision brewing, timeless materials, and a design that elevates the everyday. Each one is hand-assembled by our team here in Portland, Oregon, and we’re down to the final few. It’s the same pour over taste with the touch of just one button, and the last of its kind."
+  },
+  {
+    "name": "Ratio Four Coffee Machine",
+    "price": "$279.00",
+    "url": "https://ratiocoffee.com/products/ratio-four",
+    "description": "The Ratio Four delivers pour-over quality in a compact, elegant design with automated bloom and precision temperature control."
+  }
+]
